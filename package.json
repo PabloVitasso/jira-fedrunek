@@ -1,6 +1,6 @@
 {
   "name": "jirafedrunek",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sync Jira issues + comments and Confluence pages/spaces to local Markdown files, idempotently, via Atlassian's hosted MCP server",
   "type": "module",
   "main": "src/index.js",
@@ -30,33 +30,36 @@
     "@11ty/gray-matter": "3.0.0",
     "@modelcontextprotocol/sdk": "1.32.2",
     "commander": "15.1.0",
-    "mcp-remote": "0.16.6",
+    "mcp-remote": "0.18.3",
     "p-limit": "7.3.3",
     "p-retry": "9.0.0",
     "smol-toml": "1.9.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.14.0",
-    "eslint-config-prettier": "10.1.8",
-    "globals": "17.14.0",
-    "prettier": "3.10.0"
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.3"
   },
   "overrides": {
     "@modelcontextprotocol/sdk@1.32.2": {
-      "@hono/node-server": "2.1.7",
+      "@hono/node-server": "2.1.12",
       "body-parser": "2.4.0",
+      "cross-spawn": "7.1.2",
       "fast-uri": "3.1.9",
-      "qs": "6.17.1",
+      "hono": "4.13.27",
+      "qs": "6.17.2",
       "zod": "4.6.7"
     },
-    "mcp-remote@0.16.6": {
+    "mcp-remote@0.18.3": {
       "body-parser": "1.20.9",
-      "qs": "6.17.1",
-      "undici": "7.30.2"
+      "qs": "6.17.2",
+      "undici": "7.30.5"
     },
-    "eslint@10.14.0": {
-      "minimatch": "11.0.8"
+    "eslint@10.17.0": {
+      "cross-spawn": "7.1.2",
+      "minimatch": "11.0.13"
     }
   },
   "license": "MIT"
