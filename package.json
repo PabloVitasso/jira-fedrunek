@@ -27,7 +27,7 @@
     "format:check": "prettier --check \"{src,tests}/**/*.js\" \"*.js\""
   },
   "dependencies": {
-    "@11ty/gray-matter": "3.0.0",
+    "@11ty/gray-matter": "3.1.1",
     "@modelcontextprotocol/sdk": "1.32.2",
     "commander": "15.1.0",
     "mcp-remote": "0.18.3",
